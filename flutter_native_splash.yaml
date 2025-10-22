@@ -1,0 +1,5 @@
+flutter_native_splash:
+  image: "assets/images/bg.png"
+  color: "#000000"
+  ios: true
+  ios_content_mode: scaleToFill

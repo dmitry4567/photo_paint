@@ -1,0 +1,22 @@
+{
+    "flutter": {
+        "platforms": {
+            "ios": {
+                "default": {
+                    "projectId": "photopaint-419b5",
+                    "appId": "1:937248646773:ios:d14d989fd051e008957a3c",
+                    "uploadDebugSymbols": false,
+                    "fileOutput": "ios/Runner/GoogleService-Info.plist"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "photopaint-419b5",
+                    "configurations": {
+                        "ios": "1:937248646773:ios:d14d989fd051e008957a3c"
+                    }
+                }
+            }
+        }
+    }
+}
